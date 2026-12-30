@@ -1,0 +1,23 @@
+THIẾT BỊ ĐỒ ÁN 1,,,,,,
+STT,Tên ,Link mua ,Giá tiền,Số lượng,Ghi chú ,Thành tiền
+Điều khiển,,,,,,
+1,STM32F103C8T6,https://www.thegioiic.com/mach-stm32f103c8t6-micro-usb-han-chan-san,,2,Đã có ,0
+2,ESP32,https://www.thegioiic.com/esp32-nodemcu-luanode32-module-thu-phat-wifi-30-chan,,1,Đã có ,0
+Giao tiếp và Truyền thông ,,,,,,
+1,Module SN65HVD230DR,https://icdayroi.com/sn65hvd230dr,,3,,0
+2,USB to UART,,,,Đã có,
+Động cơ ,,,,,,
+1,Động cơ DC giảm tốc có Encoder,https://www.thegioiic.com/ga25-370-dong-co-giam-toc-co-encoder-12vdc-130-rpm-truc-4mm,154.652,2,,309304
+2,Module Driver điều khiển động cơ L298N,https://www.thegioiic.com/l298n-mach-cau-h-2a-do,33.339,1,,33339
+Cảm biến ,,,,,,
+1,Cảm biến nhiệt độ DHT11,https://www.thegioiic.com/dht11-mach-cam-bien-nhiet-do-do-am,19.380,1,,19380
+Nguồn điện ,,,,,,
+1,Khay pin,https://www.thegioiic.com/hop-pin-khay-pin-3x18650-noi-tiep-noi-day-dai-15cm,8.550,1,,8550
+2,Pin 18650,,,3,,0
+3,LM2596S Mạch Ổn Áp 5V 3A,https://www.thegioiic.com/lm2596s-mach-on-ap-5v-3a,,,Tuỳ chọn,
+Khác ,,,,,,
+1,Mạch nạp ST-Link V2,,,,Đã có ,0
+2,LED hiển thị ,,,,Đã có ,0
+3,Điện trở,,,,Đã có ,0
+4,Gá G25,https://icdayroi.com/ga-dong-co-ga25-1,25.000,2,,50000
+,,,,,Tổng ,420573
